@@ -1,0 +1,1 @@
+Download the images listed in README.md and save them in this folder with the exact filenames shown.
